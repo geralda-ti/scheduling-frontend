@@ -1,0 +1,38 @@
+{
+  "name": "scheduling",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@primevue/auto-import-resolver": "^4.2.4",
+    "@primevue/themes": "^4.2.4",
+    "@types/file-saver": "^2.0.7",
+    "axios": "^1.7.9",
+    "chart.js": "^3.3.2",
+    "file-saver": "^2.0.5",
+    "primeicons": "^7.0.0",
+    "primevue": "^4.2.4",
+    "vue": "^3.5.13",
+    "vue-router": "^4.4.0"
+  },
+  "devDependencies": {
+    "@rushstack/eslint-patch": "^1.8.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/eslint-config-prettier": "^9.0.0",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.23.0",
+    "postcss": "^8.4.40",
+    "prettier": "^3.2.5",
+    "sass": "^1.55.0",
+    "tailwindcss": "^3.4.6",
+    "tailwindcss-primeui": "^0.3.2",
+    "unplugin-vue-components": "^0.27.3",
+    "vite": "^6.0.1"
+  }
+}
